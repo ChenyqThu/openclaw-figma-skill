@@ -136,7 +136,7 @@ def cmd_export(args):
         return
     for nid, url in images.items():
         if url:
-            out = args.output or f"/tmp/figma_{nid.replace(':', '_')}.{fmt}"
+            out = args.output or f"/tmp/openclaw/figma_{nid.replace(':', '_')}.{fmt}"
             urllib.request.urlretrieve(url, out)
             print(f"Saved: {out}")
         else:
